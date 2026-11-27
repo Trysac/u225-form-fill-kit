@@ -8,8 +8,10 @@ Agents that fill forms produce values that are almost right and submit them with
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-form-fill-kit
+pip install "git+https://github.com/Trysac/u225-form-fill-kit"
 ```
 
 ## Usage
