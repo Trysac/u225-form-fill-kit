@@ -1,6 +1,5 @@
 # trysac-form-fill-kit
 
-[![PyPI version](https://badge.fury.io/py/trysac-form-fill-kit.svg)](https://pypi.org/project/trysac-form-fill-kit/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
